@@ -3497,9 +3497,9 @@ RectTransform:
   - {fileID: 575138947345583542}
   m_Father: {fileID: 2441244972519525822}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 1115.6348, y: -619.5023}
   m_SizeDelta: {x: 160, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4818200574416602727
@@ -4290,7 +4290,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 2fe229ebd239a8f4db1bf313c2686564, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 64b824c0176608f43b3f3ed037413cfe, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4410,126 +4410,107 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuizManagerArun
   questions:
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
+  - questionText: 1,Tenali Raman composed the...
+    option1: Lingapurana
+    option2: Padmapurana
+    option3: Garudapurana
+    option4: Shivapurana
+    option1IsCorrect: 1
     option2IsCorrect: 0
     option3IsCorrect: 0
     option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
+    questionAudio: {fileID: 8300000, guid: 502cf89e408ff1f40a35f3377546df66, type: 3}
+    questionVideo: {fileID: 32900000, guid: 8242b89688aa85944a20026f10d27bf6, type: 3}
+    optionStartTime: 3
+  - questionText: "2,Raman\u2019s desire was to.."
+    option1: Compose more puranas.
+    option2: "Impress King Krishnadevraya and become part of the King\u2019s durbar."
+    option3: Defeat King Krishnadevaraya and become the king himself.
+    option4: Earn money and invest in the stock market
     option1IsCorrect: 0
+    option2IsCorrect: 1
+    option3IsCorrect: 0
+    option4IsCorrect: 0
+    questionAudio: {fileID: 8300000, guid: 42f7ca8003fea0c4b83716eadad57fe6, type: 3}
+    questionVideo: {fileID: 32900000, guid: 07207e1fbef1ac846aa50957e067b9d2, type: 3}
+    optionStartTime: 3
+  - questionText: 3,Who was Tathacharya?
+    option1: Son of King Krishnadevaraya
+    option2: Durbar priest of the Vijayanagra empire
+    option3: Father of King Krishnadevaraya.
+    option4: "Kali Devi\u2019s temple priest."
+    option1IsCorrect: 0
+    option2IsCorrect: 1
+    option3IsCorrect: 0
+    option4IsCorrect: 0
+    questionAudio: {fileID: 8300000, guid: 772a02a9227694741acf03688e1c9a39, type: 3}
+    questionVideo: {fileID: 32900000, guid: 41df5bdb186226b4a9b163b55fa5fd0d, type: 3}
+    optionStartTime: 3
+  - questionText: 4,When Tenali Raman saw Tathacharya in the Kali Temple he wanted
+      to...
+    option1: Impress Thathachary.
+    option2: Beat Thathachary.
+    option3: Celebrate Krishna Jayanti with Thathachary.
+    option4: Debate Thathachary.
+    option1IsCorrect: 1
     option2IsCorrect: 0
     option3IsCorrect: 0
     option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
+    questionAudio: {fileID: 8300000, guid: 0721232538b77ad48aff04f518ee5ba9, type: 3}
+    questionVideo: {fileID: 32900000, guid: 4c14b36b960382048872107548c99e98, type: 3}
+    optionStartTime: 7
+  - questionText: "5,What did Tathacharya think after seeing Raman\u2019s Lingapurana?"
+    option1: He must have copied it from somewhwere
+    option2: "If Tenai Raman became part of King\u2019s durbar, I can listen to the
+      Lingaprana everyday."
+    option3: The Lingapurana is so boring.
+    option4: "If Tenali Raman became part of King\u2019s durbar, my fame and reputation
+      will be at risk."
     option1IsCorrect: 0
     option2IsCorrect: 0
     option3IsCorrect: 0
+    option4IsCorrect: 1
+    questionAudio: {fileID: 8300000, guid: 6357417f4467704419b1055722afa1c0, type: 3}
+    questionVideo: {fileID: 32900000, guid: 6469d07e6e02cea489ab2097308373b0, type: 3}
+    optionStartTime: 6
+  - questionText: 6,Why did Tathachary hire Raman?
+    option1: To make him do all his household chores.
+    option2: "To keep Raman close to him, so that he won\u2019t go to durbar."
+    option3: "To curtian Raman\u2019s ability to prosper."
+    option4: To learn magic tricks from Tenali Raman.
+    option1IsCorrect: 0
+    option2IsCorrect: 1
+    option3IsCorrect: 0
     option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
+    questionAudio: {fileID: 8300000, guid: 9d6e0113895dd304793efbb29d555ada, type: 3}
+    questionVideo: {fileID: 32900000, guid: 1b3b91d454c9fa64ebe629b518e0e9b0, type: 3}
+    optionStartTime: 4
+  - questionText: 7,What did Tathacharya promise Raman before leaving  for Vijayanagara?
+    option1: He will send money every month in a royal bag.
+    option2: He would send sweets and snacks signed bybthe king himself.
+    option3: He would come back the following week and bring the king with him.
+    option4: Once he settled down, he would invite Tenali Raman and have him meet
+      the King.
     option1IsCorrect: 0
     option2IsCorrect: 0
     option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
+    option4IsCorrect: 1
+    questionAudio: {fileID: 8300000, guid: 2267106543723e14786159eb3c7e6165, type: 3}
+    questionVideo: {fileID: 32900000, guid: c53820587fe290946af177563988e638, type: 3}
+    optionStartTime: 6
+  - questionText: 8,After waiting a long time for an invite from Tathacharya, what
+      did Raman do ?
+    option1: He went back to his hometown and became a farmer.
+    option2: He started a business in Managalagrir.
+    option3: He left fror Vijayanagaram with his family.
+    option4: He thought that he could wait a little while longer.
     option1IsCorrect: 0
     option2IsCorrect: 0
-    option3IsCorrect: 0
+    option3IsCorrect: 1
     option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
-    option2IsCorrect: 0
-    option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
-    option2IsCorrect: 0
-    option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
-    option2IsCorrect: 0
-    option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
-    option2IsCorrect: 0
-    option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
-  - questionText: 
-    option1: 
-    option2: 
-    option3: 
-    option4: 
-    option1IsCorrect: 0
-    option2IsCorrect: 0
-    option3IsCorrect: 0
-    option4IsCorrect: 0
-    questionAudio: {fileID: 0}
-    questionVideo: {fileID: 0}
-    optionStartTime: 0
+    questionAudio: {fileID: 8300000, guid: 0e753c99726915a4483c123182758561, type: 3}
+    questionVideo: {fileID: 32900000, guid: 07fc05e4e3248c541aa1cf96f2a973cb, type: 3}
+    optionStartTime: 7
   startPanel: {fileID: 3739257474519534754}
   options:
   - {fileID: 256823706044109969}
@@ -4543,27 +4524,27 @@ MonoBehaviour:
   quizTextReveal: {fileID: 5683521294695016614}
   finishPanel: {fileID: 8274546601862267471}
   correctPairs:
-  - audio: {fileID: 8300000, guid: f29bdab0ae30aa74d8c3fc27b90824ae, type: 3}
-    video: {fileID: 32900000, guid: 9049e8b2357fb3641b083c8592134c71, type: 3}
-  - audio: {fileID: 8300000, guid: 8fd61465f7a6b8e4487ab787ccec8e52, type: 3}
-    video: {fileID: 32900000, guid: 2870dca37a73ef14cab58190b1f6cbbc, type: 3}
-  - audio: {fileID: 8300000, guid: 69d76d6ddcab8614096f86dba05af4a1, type: 3}
-    video: {fileID: 32900000, guid: f0acd50e5e8b21a408c60d505a89aaa5, type: 3}
-  - audio: {fileID: 8300000, guid: e7d900c3346d5494d83e1551a5bf8554, type: 3}
-    video: {fileID: 32900000, guid: c6e6839d83eb9ea489304edd70f03c58, type: 3}
-  - audio: {fileID: 8300000, guid: c70bf60a5ee660a4e822c6bbab046f1f, type: 3}
-    video: {fileID: 32900000, guid: 332c7b9ef9e2545499723041b6613174, type: 3}
+  - audio: {fileID: 8300000, guid: b08056e2cf4339e42b85177c366b0424, type: 3}
+    video: {fileID: 32900000, guid: fe3fa5882b57e4a47a135758337a37dc, type: 3}
+  - audio: {fileID: 8300000, guid: ec1722c644ea2364e97fe85829065b3a, type: 3}
+    video: {fileID: 32900000, guid: fb99dc61fd47d044a974f2791ba51b29, type: 3}
+  - audio: {fileID: 8300000, guid: 486511b8933db8f4e8061979467ac24f, type: 3}
+    video: {fileID: 32900000, guid: 987441ee1a533ec4486ffec3b4fb9494, type: 3}
+  - audio: {fileID: 8300000, guid: 533a9ae77a9790846a9b7a102be4d38e, type: 3}
+    video: {fileID: 32900000, guid: aadf4962c040b524396bf1fffee819ac, type: 3}
+  - audio: {fileID: 8300000, guid: 84bf638494c9cb34893ccae4b64bf52e, type: 3}
+    video: {fileID: 32900000, guid: 06eb5f260c075dd479ca2d21c4b4d329, type: 3}
   wrongPairs:
-  - audio: {fileID: 8300000, guid: 796893d340288c242bd7e1ae3577429f, type: 3}
-    video: {fileID: 32900000, guid: b36db48ddc07aeb4f958685481a68961, type: 3}
-  - audio: {fileID: 8300000, guid: d0cb2d86ee87612419d7a1d8ca2e739d, type: 3}
-    video: {fileID: 32900000, guid: a65365de44c00924db2c288d1434cec0, type: 3}
-  - audio: {fileID: 8300000, guid: cf1f473367503664ca1f53aef26661ab, type: 3}
-    video: {fileID: 32900000, guid: d6c483c55927d3b43aa3e94f55ab5368, type: 3}
-  - audio: {fileID: 8300000, guid: 3cad024dcb9016146bfb6fa7d3bb95eb, type: 3}
-    video: {fileID: 32900000, guid: d9d4005a0b1456d4baa41e04d9eaa0d4, type: 3}
-  - audio: {fileID: 8300000, guid: 99f9b92f013c5aa4299880a5cfcc643f, type: 3}
-    video: {fileID: 32900000, guid: f74b0c924b25eec4b80d484ce46e6f44, type: 3}
+  - audio: {fileID: 8300000, guid: 6520a3dbfef56d847aaf75741ad0aeed, type: 3}
+    video: {fileID: 32900000, guid: 56dffed03691b0e45a59a39614881f78, type: 3}
+  - audio: {fileID: 8300000, guid: b3c61cc464d67b74382b4541b57400b9, type: 3}
+    video: {fileID: 32900000, guid: df43e9ab8567e9848a55ea16b74d91b2, type: 3}
+  - audio: {fileID: 8300000, guid: 8db5a2db6d4e02849b515e072a8b7b51, type: 3}
+    video: {fileID: 32900000, guid: 04a9c2fcb67784e49b4156c1c078e59d, type: 3}
+  - audio: {fileID: 8300000, guid: 92578326b8fd7b44ab5ae08539ae1722, type: 3}
+    video: {fileID: 32900000, guid: 61d3fc15d067b844985edeaca018bae1, type: 3}
+  - audio: {fileID: 8300000, guid: 5d817c414ea36734c921b932814244aa, type: 3}
+    video: {fileID: 32900000, guid: 8d4ad2b005669c74c80577d255515cd9, type: 3}
   questionAudioSource: {fileID: 8684836380119809940}
   reactionAudioSource: {fileID: 4665227760823972594}
   sageVideoPlayer: {fileID: 7739539717735012641}
@@ -4936,7 +4917,7 @@ RectTransform:
   - {fileID: 2441244972519525822}
   - {fileID: 6441501186768227530}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 85.9, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
@@ -5598,9 +5579,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2441244972519525822}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 1115.6348, y: -284.8341}
   m_SizeDelta: {x: 600, y: 40}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &864247890617383142
