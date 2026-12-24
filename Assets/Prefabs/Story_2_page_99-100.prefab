@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 1245880281970989025}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -0.433, y: 0.098567, z: 0.003}
+  m_LocalPosition: {x: -0.5140003, y: 0.098567, z: -0.0046930523}
   m_LocalScale: {x: 4.34, y: 4.34, z: 4.34}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -44,6 +44,7 @@ GameObject:
   m_Component:
   - component: {fileID: 459186617164817384}
   - component: {fileID: 3253300119956086525}
+  - component: {fileID: 6775052565461487596}
   m_Layer: 0
   m_Name: Story_2_page_99-100
   m_TagString: Untagged
@@ -141,6 +142,34 @@ MonoBehaviour:
   fadeDuration: 1.5
   postFadeDelay: 0.5
   pageTurnSound: {fileID: 0}
+--- !u!114 &6775052565461487596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1811192558619886048}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f88054253ad3c4facfa36ca1ca3dea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContentController
+  activities: []
+  activityTemplateSchemaVersion: 34
+  activityPanel: {fileID: 0}
+  defaultRaycastCamera: {fileID: 0}
+  defaultAudioSource: {fileID: 0}
+  completeImmediatelyWhenNoActivities: 1
+  restartImmediatelyOnReplay: 0
+  onActivitiesStarted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesCompleted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesReset:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1832099708961110084
 GameObject:
   m_ObjectHideFlags: 0
@@ -288,7 +317,7 @@ Transform:
   m_GameObject: {fileID: 6402058303551348000}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -0.44, y: 0.101, z: -0.004}
+  m_LocalPosition: {x: -0.528, y: 0.101, z: -0.004}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

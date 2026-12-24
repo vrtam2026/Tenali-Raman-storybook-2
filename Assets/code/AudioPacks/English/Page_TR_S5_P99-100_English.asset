@@ -15,7 +15,7 @@ MonoBehaviour:
   languageName: English
   pageId: TR_S5_P99-100
   voiceClips:
-  - clip: {fileID: 8300000, guid: 0355bbb73b341054ea3cc62b3ea9c651, type: 3}
+  - clip: {fileID: 8300000, guid: b5abf4dd412b1d74fa380f2ea9b23c62, type: 3}
     delayBefore: 0
     delayAfter: 0
     volume: 1

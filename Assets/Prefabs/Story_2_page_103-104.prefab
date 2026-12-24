@@ -142,11 +142,45 @@ MonoBehaviour:
   pageId: TR_S5_P103-104
   mediaManager: {fileID: 0}
   pageType: 0
-  layerRoot2D: {fileID: 0}
+  layerRoot2D: {fileID: 4353140446503761126}
   commonBackgroundImage: {fileID: 0}
   persistentLayers2D: []
-  storyParts: []
-  mainVideos: []
+  storyParts:
+  - partName: 
+    timing: 0
+    manualDuration: 0
+    backgroundImage: {fileID: 0}
+    restartBackgroundOnSlotStart: 0
+    mainVideos:
+    - video: {fileID: 7800852659031082131}
+      playbackSpeed: 1
+      startDelay: 0
+      freezeMode: 0
+      freezeFirstSeconds: 0
+      freezeLastSeconds: 0
+      delayAfterFinish: 0
+      loop: 0
+      waitForPartEnd: 0
+      stopAtPartEnd: 0
+      hideAtPartEnd: 0
+    mainPlayOrder: 0
+    visualLayers: []
+    backgroundVideos:
+    - video: {fileID: 0}
+      playbackSpeed: 0
+      startDelay: 0
+      loop: 1
+      freezeFirstSeconds: 0
+      freezeLastSeconds: 0
+      stopAtPartEnd: 1
+      hideAtPartEnd: 0
+      fadeIn: 0
+      fadeInDuration: 0
+      fadeOut: 0
+      fadeOutDuration: 0
+    timedChanges: []
+  mainVideos:
+  - {fileID: 7800852659031082131}
   backgroundLoopVideos: []
   mainVideoSettings: []
   backgroundVideoSettings: []
@@ -332,7 +366,7 @@ GameObject:
   - component: {fileID: 3949870064872247786}
   - component: {fileID: 7800852659031082131}
   m_Layer: 0
-  m_Name: 101-102_(V1)
+  m_Name: 103-104_(V1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -386,7 +420,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b4213be2dc4b840939e79e2d29a321, type: 2}
+  - {fileID: 2100000, guid: a0d60535273ae984081767f540a01f24, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -418,11 +452,11 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4473284024880731646}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 8b61bdb2446b0314baa8234054d98393, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 4731d6a4e370fc5489f1435e92c60c02, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
-  m_TargetTexture: {fileID: 8400000, guid: b6f392784947bdf408f7bf0daf8699ba, type: 2}
+  m_TargetTexture: {fileID: 8400000, guid: 470beab8d52644f4a96e595c4ca0e49c, type: 2}
   m_TimeReference: 0
   m_TargetMaterialRenderer: {fileID: 3949870064872247786}
   m_TargetMaterialProperty: _MainTex
@@ -470,7 +504,7 @@ Transform:
   m_GameObject: {fileID: 4898785764975958880}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -5.333333, y: 0.37407407, z: -0.014814843}
+  m_LocalPosition: {x: -1.9555552, y: 0.37407407, z: -0.014814843}
   m_LocalScale: {x: 3.7037034, y: 3.7037034, z: 3.7037034}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -594,7 +628,7 @@ Transform:
   m_GameObject: {fileID: 5906044069085425972}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -5.307407, y: 0.36506295, z: 0.011111188}
+  m_LocalPosition: {x: -1.9037044, y: 0.36506295, z: -0.017381595}
   m_LocalScale: {x: 16.074072, y: 16.074074, z: 16.074074}
   m_ConstrainProportionsScale: 1
   m_Children:

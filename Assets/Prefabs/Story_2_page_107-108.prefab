@@ -47,6 +47,7 @@ GameObject:
   - component: {fileID: 1565501480030695275}
   - component: {fileID: 4975093187327618572}
   - component: {fileID: 7926925674044906404}
+  - component: {fileID: 8004155783393025591}
   m_Layer: 0
   m_Name: Story_2_page_107-108
   m_TagString: Untagged
@@ -178,6 +179,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VuforiaTrackHook
   keepContentVisibleOnShortTrackingLoss: 1
   lostTrackingGraceSeconds: 0.6
+--- !u!114 &8004155783393025591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1883437210461206824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f88054253ad3c4facfa36ca1ca3dea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContentController
+  activities: []
+  activityTemplateSchemaVersion: 34
+  activityPanel: {fileID: 0}
+  defaultRaycastCamera: {fileID: 0}
+  defaultAudioSource: {fileID: 0}
+  completeImmediatelyWhenNoActivities: 1
+  restartImmediatelyOnReplay: 0
+  onActivitiesStarted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesCompleted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesReset:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2084524409856696243
 GameObject:
   m_ObjectHideFlags: 0
@@ -325,7 +354,7 @@ Transform:
   m_GameObject: {fileID: 3949216669741854926}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -1.6296293, y: 0.37407407, z: -0.014814843}
+  m_LocalPosition: {x: 1.8518517, y: 0.37407407, z: -0.014814843}
   m_LocalScale: {x: 3.7037032, y: 3.7037032, z: 3.7037032}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -504,7 +533,7 @@ Transform:
   m_GameObject: {fileID: 6000610281398579129}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -1.6037035, y: 0.36506295, z: 0.011111188}
+  m_LocalPosition: {x: 1.9037031, y: 0.36506295, z: -0.017381595}
   m_LocalScale: {x: 16.074072, y: 16.074076, z: 16.074076}
   m_ConstrainProportionsScale: 1
   m_Children:

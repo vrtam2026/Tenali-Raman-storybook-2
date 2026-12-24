@@ -3,7 +3,22 @@ guid: 615225e4f1afa32468d85f51224e7ce0
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: model
+    second: {fileID: 2100000, guid: 96d22a9659ed695428a28f18e7f86507, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ornament
+    second: {fileID: 2100000, guid: 4fad3e26a02611c4a97beb44d04a4a9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: slipper1
+    second: {fileID: 2100000, guid: 037b64d626f88a149972989214a2af6b, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 738776858959277042}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: -0.43999997, y: 0.101, z: -0.003999995}
+  m_LocalPosition: {x: -0.528, y: 0.101, z: -0.003999995}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -52,8 +52,8 @@ MonoBehaviour:
   - {fileID: 7250408288552622433}
   - {fileID: 4508112764322963538}
   - {fileID: 278095226588431462}
-  - {fileID: 8868346631041783639}
   - {fileID: 5245317515210820373}
+  - {fileID: 8868346631041783639}
   - {fileID: 8925004354627970315}
   - {fileID: 39624237244035315}
   - {fileID: 2737136325217169630}
@@ -268,6 +268,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8462134180535807109}
   - component: {fileID: 6357324280842388879}
+  - component: {fileID: 5900464574131770845}
   m_Layer: 0
   m_Name: Story_2_page_17-18
   m_TagString: Untagged
@@ -351,7 +352,7 @@ MonoBehaviour:
     restartBackgroundOnSlotStart: 0
     mainVideos:
     - video: {fileID: 6807130833833547542}
-      playbackSpeed: 0
+      playbackSpeed: 1
       startDelay: 0
       freezeMode: 0
       freezeFirstSeconds: 0
@@ -431,6 +432,34 @@ MonoBehaviour:
   fadeDuration: 1.5
   postFadeDelay: 0.5
   pageTurnSound: {fileID: 0}
+--- !u!114 &5900464574131770845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1727108681321020765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f88054253ad3c4facfa36ca1ca3dea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContentController
+  activities: []
+  activityTemplateSchemaVersion: 34
+  activityPanel: {fileID: 0}
+  defaultRaycastCamera: {fileID: 0}
+  defaultAudioSource: {fileID: 0}
+  completeImmediatelyWhenNoActivities: 1
+  restartImmediatelyOnReplay: 0
+  onActivitiesStarted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesCompleted:
+    m_PersistentCalls:
+      m_Calls: []
+  onActivitiesReset:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2110552834403694501
 GameObject:
   m_ObjectHideFlags: 0
@@ -701,7 +730,7 @@ Transform:
   m_GameObject: {fileID: 3469089600051240729}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -0.433, y: 0.174, z: 0}
+  m_LocalPosition: {x: -0.5140003, y: 0.174, z: -0.0046930313}
   m_LocalScale: {x: 4.34, y: 4.34, z: 4.34}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -951,7 +980,7 @@ Transform:
   m_GameObject: {fileID: 4641320808119501987}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.014000058, y: 0.151, z: -0.01700002}
+  m_LocalPosition: {x: -0.014000058, y: 0.121, z: -0.01700002}
   m_LocalScale: {x: 0.20561595, y: 0.10280798, z: 0.10280798}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1538,7 +1567,7 @@ Transform:
   m_GameObject: {fileID: 9181013019988832364}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.014000058, y: 0.121, z: -0.01700002}
+  m_LocalPosition: {x: -0.014000058, y: 0.151, z: -0.01700002}
   m_LocalScale: {x: 0.20561595, y: 0.10280798, z: 0.10280798}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1629,7 +1658,7 @@ VideoPlayer:
   m_EnabledAudioTracks: 
   m_DirectAudioMutes: 
   m_ControlledAudioTrackCount: 0
-  m_PlayOnAwake: 0
+  m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 0
   m_WaitForFirstFrame: 1

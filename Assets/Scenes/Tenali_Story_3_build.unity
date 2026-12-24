@@ -171,9 +171,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 09
+  mTrackableName: 87
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -195,9 +195,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 3454406}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 87
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -554,9 +554,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 06
+  mTrackableName: 83
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -578,9 +578,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 81644140}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 83
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -669,7 +669,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &96670921
 Transform:
   m_ObjectHideFlags: 0
@@ -745,8 +745,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 97232161}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 022
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 136
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 97232161}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -765,9 +765,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 022
+  mTrackableName: 136
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -789,9 +789,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 97232161}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 136
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -1025,8 +1025,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 104401557}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 08
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 104
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 104401557}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -1045,9 +1045,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 08
+  mTrackableName: 104
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -1069,9 +1069,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 104401557}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 104
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -5555,8 +5555,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 453460226}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 04
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 118
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 453460226}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -5575,9 +5575,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 04
+  mTrackableName: 118
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -5599,9 +5599,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 453460226}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 118
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -5727,8 +5727,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 456127299}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 014
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 128
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 456127299}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -5747,9 +5747,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 014
+  mTrackableName: 128
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -5771,9 +5771,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 456127299}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 128
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -8039,7 +8039,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &634354219
 Transform:
   m_ObjectHideFlags: 0
@@ -9622,6 +9622,52 @@ MonoBehaviour:
     pageId: TR_S3_P69-70
   - addressableKey: Story_2_page_71-72
     pageId: TR_S3_P71-72
+  - addressableKey: Story_2_page_79-80
+    pageId: TR_S4_P79-80
+  - addressableKey: Story_2_page_81-82
+    pageId: TR_S4_P81-82
+  - addressableKey: Story_2_page_83-84
+    pageId: TR_S4_P83-84
+  - addressableKey: Story_2_page_85-86
+    pageId: TR_S4_P85-86
+  - addressableKey: Story_2_page_87-88
+    pageId: TR_S4_P87-88
+  - addressableKey: Story_2_page_89-90
+    pageId: TR_S4_P89-90
+  - addressableKey: Story_2_page_97-98
+    pageId: TR_S5_P97-98
+  - addressableKey: Story_2_page_99-100
+    pageId: TR_S5_P99-100
+  - addressableKey: Story_2_page_101-102
+    pageId: TR_S5_P101-102
+  - addressableKey: Story_2_page_103-104
+    pageId: TR_S5_P103-104
+  - addressableKey: Story_2_page_105-106
+    pageId: TR_S5_P105-106
+  - addressableKey: Story_2_page_107-108
+    pageId: TR_S5_P107-108
+  - addressableKey: Story_2_page_115-116
+    pageId: TR_S6_P115-116
+  - addressableKey: Story_2_page_117-118
+    pageId: TR_S6_P117-118
+  - addressableKey: Story_2_page_119-120
+    pageId: TR_S6_P119-120
+  - addressableKey: Story_2_page_121-122
+    pageId: TR_S6_P121-122
+  - addressableKey: Story_2_page_123-124
+    pageId: TR_S6_P123-124
+  - addressableKey: Story_2_page_125-126
+    pageId: TR_S6_P125-126
+  - addressableKey: Story_2_page_127-128
+    pageId: TR_S6_P127-128
+  - addressableKey: Story_2_page_129-130
+    pageId: TR_S6_P129-130
+  - addressableKey: Story_2_page_131-132
+    pageId: TR_S6_P131-132
+  - addressableKey: Story_2_page_133-134
+    pageId: TR_S6_P133-134
+  - addressableKey: Story_2_page_135-136
+    pageId: TR_S6_P135-136
 --- !u!4 &820245036
 Transform:
   m_ObjectHideFlags: 0
@@ -9837,8 +9883,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 837970487}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 011
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 107
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 837970487}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -9857,9 +9903,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 011
+  mTrackableName: 107
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -9881,9 +9927,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 837970487}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 107
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -11419,8 +11465,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 938062983}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 010
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 124
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 938062983}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -11439,9 +11485,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 010
+  mTrackableName: 124
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -11463,9 +11509,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 938062983}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 124
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -11629,8 +11675,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 950931167}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 020
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 134
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 950931167}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -11649,9 +11695,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 020
+  mTrackableName: 134
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -11673,9 +11719,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 950931167}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 134
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -13940,8 +13986,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1244032284}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 02
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 98
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1244032284}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -13960,9 +14006,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 02
+  mTrackableName: 98
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -13984,9 +14030,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1244032284}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 98
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -14504,7 +14550,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1276280099
 Transform:
   m_ObjectHideFlags: 0
@@ -15289,8 +15335,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1403816453}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 09
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 105
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1403816453}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -15309,9 +15355,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 09
+  mTrackableName: 105
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -15333,9 +15379,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1403816453}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 105
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -15461,8 +15507,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1405077018}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 012
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 126
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1405077018}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -15481,9 +15527,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 012
+  mTrackableName: 126
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -15505,9 +15551,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1405077018}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 126
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -15633,9 +15679,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 2
+  mTrackableName: 80
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -15657,9 +15703,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1418271487}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 80
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -15912,8 +15958,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1456718998}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 015
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 129
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1456718998}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -15932,9 +15978,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 015
+  mTrackableName: 129
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -15956,9 +16002,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1456718998}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 129
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -16047,7 +16093,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1507676647
 Transform:
   m_ObjectHideFlags: 0
@@ -16126,8 +16172,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1540874107}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 06
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 120
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1540874107}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -16146,9 +16192,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 06
+  mTrackableName: 120
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -16170,9 +16216,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1540874107}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 120
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -16373,8 +16419,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1575434929}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 018
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 132
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1575434929}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -16393,9 +16439,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 018
+  mTrackableName: 132
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -16417,9 +16463,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1575434929}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 132
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -16924,9 +16970,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 04
+  mTrackableName: 82
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -16948,9 +16994,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1613108301}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 82
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -17349,8 +17395,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1669132849}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 07
-  mDatasetName: Vuforia/TenaliStory4.xml
+  mTargetName: 85
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1669132849}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -17369,9 +17415,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 07
+  mTrackableName: 85
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -17393,9 +17439,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1669132849}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 85
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -17673,8 +17719,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1707820570}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 012
-  mDatasetName: Vuforia/TenaliStory4.xml
+  mTargetName: 90
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1707820570}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -17693,9 +17739,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 012
+  mTrackableName: 90
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory4.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -17717,9 +17763,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1707820570}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 90
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -17808,7 +17854,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1711441085
 Transform:
   m_ObjectHideFlags: 0
@@ -18040,8 +18086,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1739428430}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 1
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 115
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1739428430}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -18060,9 +18106,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 1
+  mTrackableName: 115
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -18084,9 +18130,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1739428430}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 115
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -18175,7 +18221,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1743366694
 Transform:
   m_ObjectHideFlags: 0
@@ -18256,8 +18302,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 1768005249}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 04
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 100
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1768005249}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -18276,9 +18322,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 04
+  mTrackableName: 100
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -18300,9 +18346,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 1768005249}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 100
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -19612,8 +19658,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 2140070380}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 05
-  mDatasetName: Vuforia/TenaliStory5.xml
+  mTargetName: 101
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 2140070380}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -19632,9 +19678,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 05
+  mTrackableName: 101
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory5.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -19656,9 +19702,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 2140070380}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 101
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}
@@ -19784,8 +19830,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
   mObserverBehaviour: {fileID: 2144737721}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 08
-  mDatasetName: Vuforia/TenaliStory6.xml
+  mTargetName: 122
+  mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 2144737721}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
@@ -19804,9 +19850,9 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 08
+  mTrackableName: 122
   mInitializedInEditor: 1
-  mDataSetPath: Vuforia/TenaliStory6.xml
+  mDataSetPath: Vuforia/NEW_TENALI_STORYPAGES.xml
   mAspectRatio: 1
   mImageTargetType: 0
   mWidth: 1
@@ -19828,9 +19874,9 @@ MonoBehaviour:
   m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 1584010707}
+  mObserverBehaviour: {fileID: 2144737721}
   mHiddenRoot: {fileID: 0}
-  mTargetName: 61
+  mTargetName: 122
   mDatasetName: Vuforia/NEW_TENALI_STORYPAGES.xml
   mCastedBehaviour: {fileID: 1584010707}
   mMeshFilter: {fileID: 0}

@@ -20,8 +20,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0317e9e0a816affb69d877389a7e0378
+    m_Address: audio/English/TR_S6_P115-116
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 03c583861853288409064960d50c7ca8
     m_Address: audio/English/TR_S3_P51-52
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06aef52f88d8a189203ad84ef4d38735
+    m_Address: audio/English/TR_S4_P79-80
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -55,6 +65,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 261cfb5b7b5b73cc518e475e5a67c72a
+    m_Address: audio/English/TR_S6_P125-126
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 313d401ebb3f20c4280310b18a5bd60c
     m_Address: audio/English/TR_S2_P37-38
     m_ReadOnly: 0
@@ -62,6 +77,26 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3194d93f373481f4fab8690aa6bf57e0
     m_Address: audio/English/TR_S5_P105-106
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 328e4b46a9b328e475663c01b7ab934b
+    m_Address: audio/English/TR_S6_P127-128
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34a01e50e31a502e294a1f78148a76b0
+    m_Address: audio/English/TR_S4_P81-82
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37ea1d3aeb713a5b9bd749fa2be68155
+    m_Address: audio/English/TR_S4_P85-86
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4876e4a3356b02bed54916b23315a767
+    m_Address: audio/English/TR_S6_P123-124
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -75,8 +110,33 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56a8b5eef7d0804df8de54f23904cbcd
+    m_Address: audio/English/TR_S6_P121-122
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 58f7e7411e2d73145805559ff272b82a
     m_Address: audio/English/TR_S1_P9-10
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 623e7b63e35d04b13cf67f813c3baa3d
+    m_Address: audio/English/TR_S6_P117-118
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d889c116561b5aacb85e318e5f0320e
+    m_Address: audio/English/TR_S6_P119-120
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e888058b1f85b677f6a4ddf62dbd73a
+    m_Address: audio/English/TR_S6_P131-132
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76f21cae75dcea65bbdbe424bb417a20
+    m_Address: audio/English/TR_S4_P87-88
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -85,8 +145,23 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8fe2a8f23f58972a19963a99b4d355d0
+    m_Address: audio/English/TR_S4_P83-84
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 96b9b650e8f8b8c4d80eb64f0c205f79
-    m_Address: audio/English/TR_S2_P37-38
+    m_Address: audio/English/TR_S2_P35-36
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9741ff11fbe5ee9ef93af821355b3c45
+    m_Address: audio/English/TR_S6_P135-136
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9764c3f00e0679b778b63b32dd0382cf
+    m_Address: audio/English/TR_S6_P129-130
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -120,8 +195,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b847d0bdead8f0fc0b333a663fbc9d47
+    m_Address: audio/English/TR_S6_P133-134
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b991d31c9d84a17418084e222fea71a4
     m_Address: audio/English/TR_S1_P5-6
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc2d39fee09ff6601c63f7722f4afe6c
+    m_Address: audio/English/TR_S4_P89-90
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

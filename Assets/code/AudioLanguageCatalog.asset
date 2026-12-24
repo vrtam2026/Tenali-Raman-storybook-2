@@ -704,7 +704,7 @@ MonoBehaviour:
   - languageName: English
     pageId: TR_S2_P37-38
     audioPack:
-      m_AssetGUID: 96b9b650e8f8b8c4d80eb64f0c205f79
+      m_AssetGUID: 313d401ebb3f20c4280310b18a5bd60c
       m_SubObjectName: 
       m_SubObjectType: 
       m_SubObjectGUID: 
@@ -777,6 +777,142 @@ MonoBehaviour:
     pageId: TR_S5_P107-108
     audioPack:
       m_AssetGUID: e69a36da9aa06c84ab4a195f127b7cce
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P79-80
+    audioPack:
+      m_AssetGUID: 06aef52f88d8a189203ad84ef4d38735
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P81-82
+    audioPack:
+      m_AssetGUID: 34a01e50e31a502e294a1f78148a76b0
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P83-84
+    audioPack:
+      m_AssetGUID: 8fe2a8f23f58972a19963a99b4d355d0
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P85-86
+    audioPack:
+      m_AssetGUID: 37ea1d3aeb713a5b9bd749fa2be68155
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P87-88
+    audioPack:
+      m_AssetGUID: 76f21cae75dcea65bbdbe424bb417a20
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S4_P89-90
+    audioPack:
+      m_AssetGUID: bc2d39fee09ff6601c63f7722f4afe6c
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P115-116
+    audioPack:
+      m_AssetGUID: 0317e9e0a816affb69d877389a7e0378
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P117-118
+    audioPack:
+      m_AssetGUID: 623e7b63e35d04b13cf67f813c3baa3d
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P119-120
+    audioPack:
+      m_AssetGUID: 6d889c116561b5aacb85e318e5f0320e
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P121-122
+    audioPack:
+      m_AssetGUID: 56a8b5eef7d0804df8de54f23904cbcd
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P123-124
+    audioPack:
+      m_AssetGUID: 4876e4a3356b02bed54916b23315a767
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P125-126
+    audioPack:
+      m_AssetGUID: 261cfb5b7b5b73cc518e475e5a67c72a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P127-128
+    audioPack:
+      m_AssetGUID: 328e4b46a9b328e475663c01b7ab934b
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P129-130
+    audioPack:
+      m_AssetGUID: 9764c3f00e0679b778b63b32dd0382cf
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P131-132
+    audioPack:
+      m_AssetGUID: 6e888058b1f85b677f6a4ddf62dbd73a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P133-134
+    audioPack:
+      m_AssetGUID: b847d0bdead8f0fc0b333a663fbc9d47
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+  - languageName: English
+    pageId: TR_S6_P135-136
+    audioPack:
+      m_AssetGUID: 9741ff11fbe5ee9ef93af821355b3c45
       m_SubObjectName: 
       m_SubObjectType: 
       m_SubObjectGUID: 
